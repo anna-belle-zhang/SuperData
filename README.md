@@ -173,7 +173,7 @@ Superpowers is available via the [official Codex plugin marketplace](https://git
 
 ### GitHub Copilot CLI
 
-- Register the SuperData marketplace (requires read access to the repository):
+- Register the SuperData marketplace:
 
   ```bash
   copilot plugin marketplace add anna-belle-zhang/SuperData
