@@ -173,16 +173,16 @@ Superpowers is available via the [official Codex plugin marketplace](https://git
 
 ### GitHub Copilot CLI
 
-- Register the marketplace:
+- Register the SuperData marketplace (requires read access to the repository):
 
   ```bash
-  copilot plugin marketplace add obra/superpowers-marketplace
+  copilot plugin marketplace add anna-belle-zhang/SuperData
   ```
 
-- Install the plugin:
+- Install the plugin using the repository's marketplace name, `superpowers-dev`:
 
   ```bash
-  copilot plugin install superpowers@superpowers-marketplace
+  copilot plugin install superpowers@superpowers-dev
   ```
 
 ### Grok Build CLI
